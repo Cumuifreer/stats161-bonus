@@ -103,22 +103,14 @@ function analyzeGame(id, rows) {
 export function analyze(rows) {
   const complete = rows.filter(hasScores);
   const count = (group) => complete.filter((row) => row.group === group).length;
-  const exposure = {};
-  for (const group of ['human', 'ai']) {
-    const observed = complete.filter((row) => row.group === group);
-    const attempts = observed
-      .filter((row) => Number.isFinite(row.metrics?.valid) && Number.isFinite(row.metrics?.invalid))
-      .map((row) => row.metrics.valid + row.metrics.invalid);
-    exposure[group] = {
-      attempts: mean(attempts),
-      counted: attempts.length
-    };
-    if (group === 'ai') {
-      const times = observed.map((row) => row.seconds).filter(Number.isFinite);
-      exposure.ai.seconds = mean(times);
-      exposure.ai.timed = times.length;
-    }
-  }
+  const ai = complete.filter((row) => row.group === 'ai');
+  const attempts = ai
+    .filter((row) => Number.isFinite(row.metrics?.valid) && Number.isFinite(row.metrics?.invalid))
+    .map((row) => row.metrics.valid + row.metrics.invalid);
+  const times = ai.map((row) => row.seconds).filter(Number.isFinite);
+  const exposure = {
+    ai: { attempts: mean(attempts), counted: attempts.length, seconds: mean(times), timed: times.length }
+  };
   const models = [
     ...new Set(
       complete
@@ -151,7 +143,13 @@ function csvField(value) {
   return '"' + text.replaceAll('"', '""') + '"';
 }
 
+export function ratingRows(rows) {
+  return rows.map(({ enteredBy, ...record }) => record);
+}
+
 export function csv(rows) {
+  const hasAi = rows.some((row) => row.group === 'ai');
+  const hasHuman = rows.some((row) => row.group === 'human');
   const fields = [
     'id',
     'group',
@@ -162,7 +160,7 @@ export function csv(rows) {
     'within',
     'trial',
     'status',
-    ...(rows.some((row) => row.group === 'ai') ? ['seconds'] : []),
+    ...(hasAi ? ['seconds'] : []),
     'engagement',
     'functionality',
     'continue',
@@ -173,21 +171,21 @@ export function csv(rows) {
     'model',
     'effort',
     'calls',
-    'endReason',
+    ...(hasAi ? ['endReason'] : []),
     'completed',
-    'metrics'
+    ...(hasAi ? ['metrics'] : [])
   ];
   const records = rows.map((row) => {
     const data = {
       ...row,
       ...row.rating,
       seconds: row.group === 'ai' ? row.seconds : null,
+      endReason: row.group === 'ai' ? row.endReason : null,
       total: hasScores(row) ? score(row, 'total') : null,
-      metrics: row.metrics ? JSON.stringify(row.metrics) : null
+      metrics: row.group === 'ai' && row.metrics ? JSON.stringify(row.metrics) : null
     };
     return fields.map((key) => csvField(data[key])).join(',');
   });
-  const mixed = rows.some((row) => row.group === 'human');
-  const headers = fields.map((key) => mixed && key === 'seconds' ? 'ai_seconds' : key);
+  const headers = fields.map((key) => hasHuman && key === 'seconds' ? 'ai_seconds' : key);
   return [headers.join(','), ...records].join('\r\n') + '\r\n';
 }

@@ -93,8 +93,7 @@ function newStudy() {
     protocol,
     created: new Date().toISOString(),
     settings: { model: '', effort: 'xhigh' },
-    rows,
-    audit: []
+    rows
   };
 }
 export function atomic(file, value) {
@@ -102,20 +101,38 @@ export function atomic(file, value) {
   fs.writeFileSync(file + '.tmp', JSON.stringify(value, null, 2) + '\n', { mode: 0o600 });
   fs.renameSync(file + '.tmp', file);
 }
+function finishHumanRecord(row) {
+  delete row.metrics;
+  delete row.endReason;
+}
 export class Study {
   constructor(directory, { practice = false, privateDir } = {}) {
     this.directory = directory;
     this.file = path.join(directory, 'study.json');
+    this.historyFile = path.join(privateDir ?? path.join(directory, 'private'), 'entry-history.json');
+    this.history = fs.existsSync(this.historyFile)
+      ? JSON.parse(fs.readFileSync(this.historyFile))
+      : { sources: {}, audit: [] };
     this.data = fs.existsSync(this.file)
       ? JSON.parse(fs.readFileSync(this.file))
       : practice
         ? { rows: [], settings: { model: 'gpt-6.2-sol', effort: 'xhigh' } }
         : newStudy();
-    for (const edit of this.data.audit || []) {
+    let migrated = false;
+    for (const edit of this.data.audit ?? []) {
       delete edit.why;
       if (edit.before) delete edit.before.seconds;
+      if (!this.history.audit.some((saved) => saved.id === edit.id && saved.at === edit.at))
+        this.history.audit.push(edit);
+      migrated = true;
     }
+    delete this.data.audit;
     for (const r of this.data.rows) {
+      if (r.group === 'human' && 'enteredBy' in r) {
+        if (r.enteredBy) this.history.sources[r.id] ??= r.enteredBy;
+        delete r.enteredBy;
+        migrated = true;
+      }
       if (r.group === 'human' && 'seconds' in r) {
         if (privateDir) {
           const file = path.join(privateDir, 'checkpoints', r.id + '.json');
@@ -129,11 +146,20 @@ export class Study {
         }
         delete r.seconds;
       }
+      if (r.group === 'human' && r.status === 'complete') {
+        const recordedPlay = r.endReason && (r.metrics?.valid > 0 || r.metrics?.invalid > 0);
+        if (recordedPlay && !this.history.sources[r.id]) {
+          this.history.sources[r.id] = 'participant';
+          migrated = true;
+        }
+        finishHumanRecord(r);
+      }
       if (r.group === 'ai' && r.status === 'playing') {
         r.status = 'pending';
         r.interruption = 'Service stopped before rating.';
       }
     }
+    if (migrated) atomic(this.historyFile, this.history);
     this.save();
   }
   save() {
@@ -149,10 +175,20 @@ export class Study {
       (r) => r.group === 'human' && r.subject === subject && r.status !== 'complete'
     );
   }
-  complete(row, rating) {
-    row.rating = validateRating(rating);
+  complete(row, rating, enteredBy) {
+    const valid = validateRating(rating);
+    const at = new Date().toISOString();
+    if (row.group === 'human') {
+      if (row.status !== 'complete') this.history.sources[row.id] ??= enteredBy;
+      if (enteredBy === 'administrator') {
+        this.history.audit.push({ id: row.id, at, before: { rating: row.rating, status: row.status } });
+      }
+      atomic(this.historyFile, this.history);
+      finishHumanRecord(row);
+    }
+    row.rating = valid;
     row.status = 'complete';
-    row.completed = new Date().toISOString();
+    row.completed = at;
     this.save();
   }
 }

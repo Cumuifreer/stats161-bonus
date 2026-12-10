@@ -4,11 +4,11 @@ import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { games, gameOrder, protocol, Study, atomic, validateRating } from './study.mjs';
+import { games, gameOrder, protocol, Study, atomic } from './study.mjs';
 import { Boards } from './board.mjs';
 import { Provider } from './provider.mjs';
 import { Runner, promptHash } from './agent.mjs';
-import { analyze, csv } from './analysis.mjs';
+import { analyze, csv, ratingRows } from './analysis.mjs';
 import { chartSvg, reportHtml } from './report.mjs';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
@@ -69,7 +69,7 @@ app.get('/api/state', (_req, res) =>
     games,
     gameOrder,
     protocol,
-    rows: study.data.rows,
+    rows: ratingRows(study.data.rows),
     settings: study.data.settings,
     dev,
     promptHash,
@@ -164,7 +164,7 @@ app.post('/api/human/rate', (req, res) => {
   if (!((b.row.metrics?.valid || 0) + (b.row.metrics?.invalid || 0))) {
     throw Error('No gameplay attempts were observed. Repeat the exposure before rating.');
   }
-  study.complete(b.row, req.body.rating);
+  study.complete(b.row, req.body.rating, 'participant');
   boards.drop(b);
   leases.delete(b.row.subject);
   fs.rmSync(b.file, { force: true });
@@ -189,19 +189,12 @@ app.post('/api/human/edit', (req, res) => {
   if (row.group !== 'human') throw Error('Choose a human study record.');
   if (row !== study.next(row.subject) && row.status !== 'complete')
     throw Error('Enter outstanding sessions in their assigned order.');
-  const valid = validateRating(req.body.rating);
-  study.data.audit.push({
-    id: row.id,
-    at: new Date().toISOString(),
-    before: { rating: row.rating, status: row.status }
-  });
+  study.complete(row, req.body.rating, 'administrator');
   const b = leases.get(row.subject);
   if (b?.row.id === row.id) {
     boards.drop(b);
     leases.delete(row.subject);
   }
-  row.enteredBy = 'administrator';
-  study.complete(row, valid);
   fs.rmSync(path.join(privateDir, 'checkpoints', row.id + '.json'), { force: true });
   res.json({ ok: true });
 });
@@ -331,7 +324,7 @@ app.get('/api/export/:format', async (req, res) => {
     case 'csv':
       return res.attachment('gamehub-ratings.csv').send(csv(rows));
     case 'json':
-      return res.attachment('gamehub-study.json').json(study.data);
+      return res.attachment('gamehub-study.json').json({ ...study.data, rows: ratingRows(rows) });
     case 'svg':
       return res
         .attachment('gamehub-effects.svg')

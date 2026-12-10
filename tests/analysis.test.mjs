@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { analyze, csv } from '../server/analysis.mjs';
+import { analyze, csv, ratingRows } from '../server/analysis.mjs';
 import { chartSvg, reportHtml } from '../server/report.mjs';
 
 function record(group, subject, version, engagement, within) {
@@ -88,4 +88,15 @@ test('CSV safely handles multiline feedback, quotes and spreadsheet expressions'
   assert.ok(raw.includes('"tabs, ""quotes""\nand lines"'));
   assert.ok(raw.includes('"\' =1+1"'));
   assert.ok(raw.includes('"18"'));
+});
+
+test('rating views omit the entry method while the stored records retain it', () => {
+  const rows = ['participant', 'administrator'].map((enteredBy, index) => ({
+    ...record('human', 'P0' + (index + 1), 'original', 6, 1), enteredBy
+  }));
+  const visible = ratingRows(rows);
+  assert.deepEqual(visible, rows.map((row) => record('human', row.subject, 'original', 6, 1)));
+  assert.deepEqual(rows.map((row) => row.enteredBy), ['participant', 'administrator']);
+  assert.equal(csv(rows), csv(visible));
+  assert.ok(!csv(rows).split('\r\n')[0].split(',').includes('enteredBy'));
 });

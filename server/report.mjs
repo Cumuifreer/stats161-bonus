@@ -173,7 +173,7 @@ export function reportHtml(analysis, protocolText = protocol.description) {
   <table class="numeric means"><thead><tr><th>Game</th><th>Group · version</th><th>n</th><th>Engagement</th><th>Functionality</th><th>Continue</th><th>Total</th></tr></thead><tbody>${tableMeans}</tbody></table>
   <p class="note">Cell means use every completed rating for that group and version. An em dash indicates unavailable data. Incomplete human pairs can contribute to a cell mean.</p>
   <figure>${chartSvg(analysis)}</figure>
-  <h3>Exposure during completed sessions</h3><p>Human sessions with recorded moves averaged ${fixed(analysis.exposure.human.attempts)} attempts (n = ${analysis.exposure.human.counted}). AI sessions averaged ${fixed(analysis.exposure.ai.seconds)} active seconds (n = ${analysis.exposure.ai.timed}) and ${fixed(analysis.exposure.ai.attempts)} attempts (n = ${analysis.exposure.ai.counted}).</p></section>
+  <h3>AI gameplay</h3><p>AI sessions averaged ${fixed(analysis.exposure.ai.seconds)} active seconds (n = ${analysis.exposure.ai.timed}) and ${fixed(analysis.exposure.ai.attempts)} attempts (n = ${analysis.exposure.ai.counted}).</p></section>
   <section>${header('Human–AI comparison', 3)}<h2>Response to each modification</h2>
   <p>Positive changes favor the modified version. The gap is the human change minus the AI change. Brackets give approximate 95% confidence intervals in rating points.</p>
   <table class="numeric effects"><thead><tr><th>Game</th><th>Measure</th><th>Human change</th><th>AI change</th><th>Human–AI gap</th></tr></thead><tbody>${tableEffects}</tbody></table>

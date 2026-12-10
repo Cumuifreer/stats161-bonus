@@ -30,7 +30,7 @@ The AI trials used `gpt-6.2-sol` with `xhigh` reasoning. Each trial starts with 
 ## Data and reproduction
 
 - The [AI ratings table](data/ai-ratings.csv) lists the scores and feedback by game, version and trial number.
-- [Study data](data/study.json) drives the app. For human records, `position` is the session number (1–8) and `within` identifies which version the participant plays first or second. Pending ratings are null.
+- [Study data](data/study.json) contains the anonymous ratings, written feedback and assignments. For human records, `position` is the session number (1–8) and `within` identifies which version the participant plays first or second. GameHub keeps entry and correction details in local private storage.
 - [Trial records](data/trials/) contain screenshots, actions and outcomes. The `attempt` field in the study data identifies the matching folder. Two additional attempts ended with connection failures and produced no ratings.
 - The [source list](games/SOURCES.md) gives the upstream revisions, licenses and files changed for each modification.
 

@@ -12,6 +12,7 @@ import {
   stage,
   ratingForm,
   readRating,
+  statusLabel,
   intro,
   blank,
   total,
@@ -121,7 +122,7 @@ function profile(p) {
     next = rs.find((r) => r.status !== 'complete');
   modal(
     'Participant ' + p,
-    `<p>${rs.filter((r) => r.status === 'complete').length} of 8 sessions completed. Each session begins on the opening board and ends after 12 attempts, two minutes, or the board ending. Use the mouse or keyboard to play manually.</p>${next ? `<p class="field">Next · ${state.games[next.game].name} · Session ${next.position}</p>${btn(next.status === 'rating' ? 'Resume rating' : 'Enter participant session', 'enter', 'play', 'primary', `data-subject="${p}"`)}` : ''}<div class="panel"><details><summary>Human study records</summary><p>Choose a session to enter or edit its feedback.</p><div class="tblwrap"><table><tbody>${rs.map((r) => `<tr><td>${r.position}</td><td>${state.games[r.game].name}</td><td>${r.status}</td><td>${r.status === 'complete' || r === next ? btn('Edit', 'edit', 'pencil', '', `data-id="${r.id}"`) : ''}</td></tr>`).join('')}</tbody></table></div></details></div>`
+    `<p>${rs.filter((r) => r.status === 'complete').length} of 8 sessions completed. Each session begins on the opening board and ends after 12 attempts, two minutes, or the board ending. Use the mouse or keyboard to play manually.</p>${next ? `<p class="field">Next · ${state.games[next.game].name} · Session ${next.position}</p>${btn(next.status === 'rating' ? 'Resume rating' : 'Enter participant session', 'enter', 'play', 'primary', `data-subject="${p}"`)}` : ''}<div class="panel"><details><summary>Human study records</summary><p>Choose a session to enter or edit its feedback.</p><div class="tblwrap"><table><tbody>${rs.map((r) => `<tr><td>${r.position}</td><td>${state.games[r.game].name}</td><td>${statusLabel(r.status)}</td><td>${r.status === 'complete' || r === next ? btn('Edit', 'edit', 'pencil', '', `data-id="${r.id}"`) : ''}</td></tr>`).join('')}</tbody></table></div></details></div>`
   );
 }
 function edit(id) {

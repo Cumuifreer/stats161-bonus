@@ -9,6 +9,7 @@ export const icon = (name) =>
   `<i aria-hidden="true" class="icon" style="--icon:url('/icons/${name}.svg')"></i>`;
 export const btn = (text, action, ico = '', cls = '', fields = '') =>
   `<button type="button" class="btn ${cls}" data-act="${action}" ${fields}>${ico ? icon(ico) : ''}${text}</button>`;
+export const statusLabel = (status) => status === 'complete' ? 'Completed' : status;
 export const num = (v) => (Number.isFinite(v) ? Number(v.toFixed(2)) : '—');
 export async function api(route, data) {
   const res = await fetch(

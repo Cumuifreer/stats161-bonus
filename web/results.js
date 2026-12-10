@@ -1,4 +1,4 @@
-import { api, esc, icon, num, intro, total, ver, btn } from './ui.js';
+import { api, esc, icon, num, intro, total, ver, btn, statusLabel } from './ui.js';
 const dims = {
   total: 'Total score',
   engagement: 'Engagement',
@@ -27,7 +27,7 @@ export async function results(s) {
     `<div class="metrics">${[
       ['users', 'Human ratings', a.progress.human.complete + ' / 48'],
       ['bot', 'AI ratings', a.progress.ai.complete + ' / 40'],
-      ['activity', 'Human mean attempts', num(a.exposure.human.attempts)],
+      ['activity', 'AI mean attempts', num(a.exposure.ai.attempts)],
       ['clock', 'AI mean time', num(a.exposure.ai.seconds) + ' s']
     ]
       .map(
@@ -92,7 +92,7 @@ export async function results(s) {
        s.games[r.game].name,
        ver(r.version),
        r.position ?? '—',
-       r.status,
+       statusLabel(r.status),
        r.group === 'ai' ? num(r.seconds) : '—',
        total(r.rating),
        r.rating ? btn('View', 'feedback', '', '', `data-id="${r.id}"`) : '—'
