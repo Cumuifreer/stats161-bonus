@@ -1,0 +1,37 @@
+{"time":"2026-12-06T03:18:28.846Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"7bb89bef-e2de-41b0-a30e-c10df55ef9eb","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:18:29.938Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:18:32.294Z","event":"decision","note":"Start Water Sort to reveal the opening board.","actions":[{"kind":"click","x":500,"y":464,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:32.297Z","event":"input","action":{"kind":"click","x":500,"y":464,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:32.557Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:18:34.940Z","event":"decision","note":"Pour the red top layer from the first tube into the fourth tube to reveal the layer underneath.","actions":[{"kind":"click","x":336,"y":268,"key":"","dy":0},{"kind":"click","x":582,"y":363,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:34.946Z","event":"input","action":{"kind":"click","x":336,"y":268,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:35.199Z","event":"input","action":{"kind":"click","x":582,"y":363,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:35.466Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:18:40.157Z","event":"decision","note":"Pour the yellow from tubes two and three into the empty fifth tube to uncover their next colors.","actions":[{"kind":"click","x":418,"y":268,"key":"","dy":0},{"kind":"click","x":664,"y":360,"key":"","dy":0},{"kind":"click","x":500,"y":268,"key":"","dy":0},{"kind":"click","x":664,"y":360,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:40.159Z","event":"input","action":{"kind":"click","x":418,"y":268,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:40.412Z","event":"input","action":{"kind":"click","x":664,"y":360,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:40.664Z","event":"input","action":{"kind":"click","x":500,"y":268,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:40.922Z","event":"input","action":{"kind":"click","x":664,"y":360,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:41.205Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:18:44.765Z","event":"decision","note":"Group the exposed reds in tube four and the blues in tube two to uncover two hidden layers.","actions":[{"kind":"click","x":500,"y":324,"key":"","dy":0},{"kind":"click","x":582,"y":443,"key":"","dy":0},{"kind":"click","x":336,"y":324,"key":"","dy":0},{"kind":"click","x":418,"y":324,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:44.770Z","event":"input","action":{"kind":"click","x":500,"y":324,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:45.026Z","event":"input","action":{"kind":"click","x":582,"y":443,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:45.280Z","event":"input","action":{"kind":"click","x":336,"y":324,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:45.534Z","event":"input","action":{"kind":"click","x":418,"y":324,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:45.803Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:18:50.127Z","event":"decision","note":"Group the yellow in tube five and the blue in tube three to reveal two hidden layers.","actions":[{"kind":"click","x":336,"y":385,"key":"","dy":0},{"kind":"click","x":664,"y":385,"key":"","dy":0},{"kind":"click","x":418,"y":269,"key":"","dy":0},{"kind":"click","x":500,"y":385,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:50.129Z","event":"input","action":{"kind":"click","x":336,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:50.385Z","event":"input","action":{"kind":"click","x":664,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:50.641Z","event":"input","action":{"kind":"click","x":418,"y":269,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:50.895Z","event":"input","action":{"kind":"click","x":500,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:51.166Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:18:58.162Z","event":"decision","note":"Pour the two exposed red layers into the fourth tube to finish the red stack.","actions":[{"kind":"click","x":336,"y":443,"key":"","dy":0},{"kind":"click","x":582,"y":385,"key":"","dy":0},{"kind":"click","x":418,"y":385,"key":"","dy":0},{"kind":"click","x":582,"y":325,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:58.164Z","event":"input","action":{"kind":"click","x":336,"y":443,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:58.420Z","event":"input","action":{"kind":"click","x":582,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:58.675Z","event":"input","action":{"kind":"click","x":418,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:58.929Z","event":"input","action":{"kind":"click","x":582,"y":325,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:59.198Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:19:02.712Z","event":"decision","note":"Pour the last yellow layer from tube two into tube five to finish the yellow stack.","actions":[{"kind":"click","x":418,"y":444,"key":"","dy":0},{"kind":"click","x":664,"y":386,"key":"","dy":0}]}
+{"time":"2026-12-06T03:19:02.718Z","event":"input","action":{"kind":"click","x":418,"y":444,"key":"","dy":0}}
+{"time":"2026-12-06T03:19:02.976Z","event":"input","action":{"kind":"click","x":664,"y":386,"key":"","dy":0}}
+{"time":"2026-12-06T03:19:08.349Z","event":"rating","rating":{"engagement":7,"functionality":8,"continue":7,"pros":"The tap-to-pour instructions were clear, the pours worked as expected, and the move counter and completion screen gave clear feedback.","cons":"The blue tube gained a green completion outline while its bottom layer still showed a question mark, and the results screen did not explain how to earn the third star.","reason":"Revealing hidden layers kept the opening puzzle interesting, though it was fairly easy and cleared in 10 moves. I’d play another level to see how the difficulty ramps up."},"actualModel":"gpt-6.2-sol","seconds":33.5,"metrics":{"valid":10,"invalid":0,"moves":10,"levels":1,"terminal":true}}

@@ -1,0 +1,28 @@
+{"time":"2026-12-06T03:23:44.860Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"85dc7985-f8a9-449e-a707-dc5c05bc2a83","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:23:45.448Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:23:51.675Z","event":"decision","note":"Slide the two 2s down, then left to try to merge them into a 4.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:51.680Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:51.934Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:52.214Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:23:57.353Z","event":"decision","note":"Move right to line up the two 2s, then down to merge them along the bottom edge.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:23:57.354Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:23:57.609Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:57.894Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:24:01.243Z","event":"decision","note":"Move left to merge the 4s, then down to bring the two 2s together.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:24:01.244Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:24:01.496Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:24:01.757Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:24:06.486Z","event":"decision","note":"Press Down to merge the two 2s into a 4 in the bottom-right corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:24:06.490Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:24:06.761Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:25:10.080Z","event":"decision","note":"Press Left to close the gap in the bottom row and stack the 2 above the leftmost 4.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:25:10.085Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:25:10.359Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:25:16.255Z","event":"decision","note":"Press Down, Right, then Down to try to merge two 4s in the bottom-right corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:25:16.261Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:25:16.517Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:25:16.770Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:25:17.040Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:25:20.073Z","event":"decision","note":"Press Right to merge the two 8s into a 16 and the neighboring 2s into a 4.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}]}
+{"time":"2026-12-06T03:25:20.075Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:25:23.729Z","event":"rating","rating":{"engagement":8,"functionality":9,"continue":8,"pros":"Arrow-key moves and merges behaved as expected, the board was easy to read, and the score and move counter updated correctly.","cons":"None observed in the 12 moves played.","reason":"Planning merges kept the opening engaging, and making a 16 on the final move made me want to keep building. The tested controls worked reliably; undo and swipe were not tested."},"actualModel":"gpt-6.2-sol","seconds":95.1,"metrics":{"valid":12,"invalid":0,"score":52,"moves":12,"levels":0,"terminal":false}}

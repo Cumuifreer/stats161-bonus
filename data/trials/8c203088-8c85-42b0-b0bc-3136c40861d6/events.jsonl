@@ -1,0 +1,26 @@
+{"time":"2026-12-06T03:28:02.485Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"827418d8-c073-4e33-bd82-134cc4fc7ee5","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:28:03.092Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:28:06.912Z","event":"decision","note":"Move left, then down to merge the 2s toward the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:28:06.915Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:07.175Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:28:07.445Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:28:11.630Z","event":"decision","note":"Move down, then left to merge the two 2s along the bottom row.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:28:11.632Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:28:11.885Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:12.164Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:28:15.715Z","event":"decision","note":"Move left to merge the two 4s into an 8 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:28:15.719Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:15.982Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:28:18.782Z","event":"decision","note":"Merge the bottom-row 2s, then bring the top tile down while keeping the 8 in the corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:28:18.792Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:19.045Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:28:19.309Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:28:31.440Z","event":"decision","note":"Move down and then left three times to chain the bottom-row merges into a 16.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:28:31.443Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:28:31.696Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:31.958Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:32.210Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:28:32.493Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:28:35.114Z","event":"decision","note":"Move down to merge the two 2s in the second column while keeping the 16 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:28:35.119Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:28:38.895Z","event":"rating","rating":{"engagement":8,"functionality":9,"continue":8,"pros":"Arrow-key moves and merges behaved as described, tile values were easy to read, and the score and move count updated after each move.","cons":"No functional issues observed in the 12 moves played.","reason":"Planning a chain of merges into a 16 was satisfying, the controls worked as expected, and the board still had room to build toward a 32."},"actualModel":"gpt-6.2-sol","seconds":32.5,"metrics":{"valid":12,"invalid":0,"score":56,"moves":12,"levels":0,"terminal":false}}

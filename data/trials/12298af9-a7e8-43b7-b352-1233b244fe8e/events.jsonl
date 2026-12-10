@@ -1,0 +1,30 @@
+{"time":"2026-12-06T03:23:05.168Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"5f0885c4-138b-43f9-9941-45accd173876","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:23:05.784Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:23:10.202Z","event":"decision","note":"Move down, then left to merge the two starting 2s in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:10.207Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:10.461Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:10.735Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:23:13.003Z","event":"decision","note":"Slide left to merge the two 4s into an 8 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:13.005Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:13.267Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:23:15.935Z","event":"decision","note":"Slide left to merge the two 2s without moving the corner 8.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:15.939Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:16.201Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:23:19.907Z","event":"decision","note":"Slide down to bring the 2 to the bottom row while keeping the 8 in the corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:23:19.911Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:20.185Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:23:25.059Z","event":"decision","note":"Slide left, then down to merge the two 2s beside the corner 8.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:23:25.061Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:25.314Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:25.585Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:23:30.710Z","event":"decision","note":"Move down, then left to merge the two 2s along the bottom row.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:30.714Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:30.968Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:31.234Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:23:35.165Z","event":"decision","note":"Press left twice to turn the two 4s and the corner 8 into a 16.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:23:35.170Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:35.424Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:23:35.687Z","event":"observe","file":"view-008.jpg"}
+{"time":"2026-12-06T03:23:40.582Z","event":"decision","note":"Press down to merge the two stacked 2s while keeping the 16 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:23:40.584Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:23:44.564Z","event":"rating","rating":{"engagement":8,"functionality":9,"continue":8,"pros":"Arrow-key moves and merges worked as expected, the tiles were easy to read, and the score and move count updated as I played.","cons":"No functional issues observed in the 12 moves played.","reason":"Planning consecutive merges kept the opening interesting, and building a 16 in the corner made me want to see how far I could take it. The core controls worked reliably; I did not test Undo or swipe controls."},"actualModel":"gpt-6.2-sol","seconds":35.3,"metrics":{"valid":12,"invalid":0,"score":52,"moves":12,"levels":0,"terminal":false}}

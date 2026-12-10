@@ -1,0 +1,14 @@
+{
+  "id": "e6fbc555-9497-4e91-9870-3cb4eb5cafc2",
+  "attempt": "7c1ed013-4de1-4434-84be-26189ca2f633",
+  "state": "complete",
+  "started": "2026-12-06T03:25:51.449Z",
+  "finished": "2026-12-06T03:26:38.213Z",
+  "calls": 11,
+  "game": "2048",
+  "version": "original",
+  "trial": 4,
+  "model": "gpt-6.2-sol",
+  "effort": "xhigh",
+  "promptHash": "a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded"
+}

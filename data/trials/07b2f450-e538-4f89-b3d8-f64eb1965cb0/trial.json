@@ -1,0 +1,14 @@
+{
+  "id": "39d4bbbf-73a1-4c09-9e66-6a34ae329f54",
+  "attempt": "07b2f450-e538-4f89-b3d8-f64eb1965cb0",
+  "state": "complete",
+  "started": "2026-12-06T03:27:50.916Z",
+  "finished": "2026-12-06T03:30:06.503Z",
+  "calls": 15,
+  "game": "gems",
+  "version": "modified",
+  "trial": 5,
+  "model": "gpt-6.2-sol",
+  "effort": "xhigh",
+  "promptHash": "a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded"
+}

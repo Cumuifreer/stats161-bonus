@@ -1,0 +1,15 @@
+{
+  "id": "ac5e81d3-794a-47a8-a882-22e7c939e88a",
+  "attempt": "d83c5385-019b-419b-904c-be6f4590b0bf",
+  "state": "failed",
+  "started": "2026-12-06T03:16:24.738Z",
+  "finished": "2026-12-06T03:16:38.209Z",
+  "calls": 4,
+  "game": "water",
+  "version": "original",
+  "trial": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "xhigh",
+  "promptHash": "a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded",
+  "error": "fetch failed"
+}

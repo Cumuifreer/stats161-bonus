@@ -1,0 +1,28 @@
+{"time":"2026-12-06T03:25:56.647Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"8ca1d87f-be22-4a67-a2c7-0115f886e271","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:25:57.257Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:25:59.799Z","event":"decision","note":"Slide the 2 down to sit directly above the 4.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:25:59.801Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:00.063Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:26:04.778Z","event":"decision","note":"Bring the two 4s together on the bottom row and merge them into an 8.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:26:04.782Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:05.043Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:05.321Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:26:08.102Z","event":"decision","note":"Merge the two 2s in the left column while keeping the 8 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:26:08.104Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:08.364Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:26:11.076Z","event":"decision","note":"Merge the two right-column 2s into a 4 while keeping the 8 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:26:11.079Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:11.358Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:26:15.244Z","event":"decision","note":"Slide the bottom-row 4 next to the 8 without moving the 8 out of its corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:26:15.247Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:15.523Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:26:22.659Z","event":"decision","note":"Line up the two 2s, then merge down the left column to build a 16 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:26:22.662Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:22.914Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:23.168Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:23.424Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:23.690Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:26:28.871Z","event":"decision","note":"Merge both pairs of 4s while keeping the 16 in the bottom-left corner.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:26:28.872Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:29.126Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:37.149Z","event":"rating","rating":{"engagement":8,"functionality":9,"continue":8,"pros":"Arrow-key moves and merges worked as expected, the tiles were easy to read, and the score and move count updated correctly.","cons":"The worked example was cut off at the bottom of the viewport, though the basic rules were visible. No gameplay issues observed.","reason":"Planning a chain of merges into a 16 was satisfying, and the board still had enough room at the 12-move limit that I wanted to see how far I could build."},"actualModel":"gpt-6.2-sol","seconds":32.3,"metrics":{"valid":12,"invalid":0,"score":64,"moves":12,"levels":0,"terminal":false}}

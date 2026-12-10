@@ -1,0 +1,31 @@
+{"time":"2026-12-06T03:18:28.852Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"fee5d0c7-3aba-49ba-996a-9e1d88e269e8","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:18:29.945Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:18:32.404Z","event":"decision","note":"Click Start to open the first Water Sort board.","actions":[{"kind":"click","x":500,"y":464,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:32.406Z","event":"input","action":{"kind":"click","x":500,"y":464,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:32.666Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:18:36.748Z","event":"decision","note":"Pour the top blue layer from the first tube into the fourth tube to expose the yellow beneath it.","actions":[{"kind":"click","x":336,"y":353,"key":"","dy":0},{"kind":"click","x":582,"y":353,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:36.756Z","event":"input","action":{"kind":"click","x":336,"y":353,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:37.014Z","event":"input","action":{"kind":"click","x":582,"y":353,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:37.283Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:18:41.929Z","event":"decision","note":"Combine the exposed yellow layers in the fifth tube to uncover the blue beneath them.","actions":[{"kind":"click","x":500,"y":350,"key":"","dy":0},{"kind":"click","x":664,"y":350,"key":"","dy":0},{"kind":"click","x":336,"y":350,"key":"","dy":0},{"kind":"click","x":664,"y":350,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:41.932Z","event":"input","action":{"kind":"click","x":500,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:42.188Z","event":"input","action":{"kind":"click","x":664,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:42.441Z","event":"input","action":{"kind":"click","x":336,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:42.694Z","event":"input","action":{"kind":"click","x":664,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:42.962Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:18:47.077Z","event":"decision","note":"Move the first tube’s blue to the fourth tube, then stack the second tube’s reds in the first.","actions":[{"kind":"click","x":336,"y":350,"key":"","dy":0},{"kind":"click","x":582,"y":350,"key":"","dy":0},{"kind":"click","x":418,"y":350,"key":"","dy":0},{"kind":"click","x":336,"y":350,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:47.079Z","event":"input","action":{"kind":"click","x":336,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:47.335Z","event":"input","action":{"kind":"click","x":582,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:47.591Z","event":"input","action":{"kind":"click","x":418,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:47.845Z","event":"input","action":{"kind":"click","x":336,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:48.115Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:18:51.727Z","event":"decision","note":"Pour the second tube’s blue into the fourth, then move its red into the first to complete the red tube.","actions":[{"kind":"click","x":418,"y":350,"key":"","dy":0},{"kind":"click","x":582,"y":350,"key":"","dy":0},{"kind":"click","x":418,"y":350,"key":"","dy":0},{"kind":"click","x":336,"y":350,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:51.733Z","event":"input","action":{"kind":"click","x":418,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:51.987Z","event":"input","action":{"kind":"click","x":582,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:52.239Z","event":"input","action":{"kind":"click","x":418,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:52.496Z","event":"input","action":{"kind":"click","x":336,"y":350,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:52.796Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:18:57.018Z","event":"decision","note":"Pour the third tube’s blue into the fourth to finish the board.","actions":[{"kind":"click","x":500,"y":443,"key":"","dy":0},{"kind":"click","x":582,"y":443,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:57.023Z","event":"input","action":{"kind":"click","x":500,"y":443,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:57.292Z","event":"input","action":{"kind":"click","x":582,"y":443,"key":"","dy":0}}
+{"time":"2026-12-06T03:19:04.303Z","event":"rating","rating":{"engagement":7,"functionality":9,"continue":8,"pros":"The instructions were clear, every tap-to-pour move worked as expected, and the move counter and completion screen correctly showed an eight-move clear.","cons":"There was no visible Next Level button on the clear screen; I observed no issues with the pours themselves.","reason":"The opening board was quick and satisfying, though it didn’t require much planning. I’d play another board to see how the difficulty ramps up."},"actualModel":"gpt-6.2-sol","seconds":27.8,"metrics":{"valid":8,"invalid":0,"moves":8,"levels":1,"terminal":true}}

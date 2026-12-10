@@ -1,0 +1,14 @@
+node_modules/
+.work/
+.local/
+private/
+.DS_Store
+.env
+.env.*
+*.log
+.playwright-cli/
+
+# Local course handout and generated report exports
+/Bonus_Project.docx
+/output/
+/data/*.tmp

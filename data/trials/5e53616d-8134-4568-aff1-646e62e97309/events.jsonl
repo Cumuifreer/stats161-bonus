@@ -1,0 +1,23 @@
+{"time":"2026-12-06T03:26:37.157Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"ed75a91f-d737-42fb-b858-52c732e85db3","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:26:37.722Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:26:39.758Z","event":"decision","note":"Open the first board by dismissing the welcome screen.","actions":[{"kind":"click","x":500,"y":480,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:39.762Z","event":"input","action":{"kind":"click","x":500,"y":480,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:40.027Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:26:45.648Z","event":"decision","note":"Move up and left to stand directly below the upper crate.","actions":[{"kind":"key","x":570,"y":513,"key":"ArrowUp","dy":0},{"kind":"key","x":570,"y":443,"key":"ArrowUp","dy":0},{"kind":"key","x":570,"y":373,"key":"ArrowLeft","dy":0},{"kind":"key","x":500,"y":373,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:26:45.652Z","event":"input","action":{"kind":"key","x":570,"y":513,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:26:45.906Z","event":"input","action":{"kind":"key","x":570,"y":443,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:26:46.163Z","event":"input","action":{"kind":"key","x":570,"y":373,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:46.415Z","event":"input","action":{"kind":"key","x":500,"y":373,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:46.683Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:26:52.701Z","event":"decision","note":"Circle around the wall on the right to approach the upper crate from above.","actions":[{"kind":"key","x":430,"y":373,"key":"ArrowRight","dy":0},{"kind":"key","x":500,"y":373,"key":"ArrowRight","dy":0},{"kind":"key","x":570,"y":373,"key":"ArrowUp","dy":0},{"kind":"key","x":570,"y":303,"key":"ArrowUp","dy":0}]}
+{"time":"2026-12-06T03:26:52.707Z","event":"input","action":{"kind":"key","x":430,"y":373,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:26:52.961Z","event":"input","action":{"kind":"key","x":500,"y":373,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:26:53.219Z","event":"input","action":{"kind":"key","x":570,"y":373,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:26:53.472Z","event":"input","action":{"kind":"key","x":570,"y":303,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:26:53.735Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:26:58.660Z","event":"decision","note":"Push the upper crate down one square, then step left to start lining up a sideways push.","actions":[{"kind":"key","x":570,"y":233,"key":"ArrowLeft","dy":0},{"kind":"key","x":500,"y":233,"key":"ArrowLeft","dy":0},{"kind":"key","x":430,"y":233,"key":"ArrowDown","dy":0},{"kind":"key","x":430,"y":303,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:26:58.663Z","event":"input","action":{"kind":"key","x":570,"y":233,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:58.917Z","event":"input","action":{"kind":"key","x":500,"y":233,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:26:59.172Z","event":"input","action":{"kind":"key","x":430,"y":233,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:26:59.429Z","event":"input","action":{"kind":"key","x":430,"y":303,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:27:03.474Z","event":"rating","rating":{"engagement":7,"functionality":8,"continue":7,"pros":"The start button worked, arrow-key movement and crate pushing behaved as expected, and the move counter tracked all 12 moves.","cons":"The move counter was low-contrast, and the bottom toolbar icons did not all explain their functions at a glance.","reason":"The compact board made me plan how to approach the first crate, and I wanted to try the next push when the session ended. I did not solve the board or test the toolbar."},"actualModel":"gpt-6.2-sol","seconds":22.2,"metrics":{"valid":12,"invalid":0,"moves":12,"levels":0,"terminal":false}}

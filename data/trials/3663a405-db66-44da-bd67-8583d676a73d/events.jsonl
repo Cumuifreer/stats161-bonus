@@ -1,0 +1,35 @@
+{"time":"2026-12-06T03:24:49.264Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"e2da6002-2571-48e1-9181-788659dd03e8","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:24:49.861Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:24:52.157Z","event":"decision","note":"Click Start to reveal the opening board.","actions":[{"kind":"click","x":500,"y":465,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:52.164Z","event":"input","action":{"kind":"click","x":500,"y":465,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:52.424Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:24:56.642Z","event":"decision","note":"Pour the exposed blue layers from the first two tubes into the fourth tube.","actions":[{"kind":"click","x":335,"y":349,"key":"","dy":0},{"kind":"click","x":581,"y":349,"key":"","dy":0},{"kind":"click","x":417,"y":349,"key":"","dy":0},{"kind":"click","x":581,"y":349,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:56.648Z","event":"input","action":{"kind":"click","x":335,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:56.904Z","event":"input","action":{"kind":"click","x":581,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:57.160Z","event":"input","action":{"kind":"click","x":417,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:57.416Z","event":"input","action":{"kind":"click","x":581,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:57.691Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:25:01.316Z","event":"decision","note":"Pour the exposed red layers from the first and third tubes into the fifth tube.","actions":[{"kind":"click","x":335,"y":349,"key":"","dy":0},{"kind":"click","x":664,"y":349,"key":"","dy":0},{"kind":"click","x":500,"y":349,"key":"","dy":0},{"kind":"click","x":664,"y":349,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:01.320Z","event":"input","action":{"kind":"click","x":335,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:01.574Z","event":"input","action":{"kind":"click","x":664,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:01.829Z","event":"input","action":{"kind":"click","x":500,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:02.082Z","event":"input","action":{"kind":"click","x":664,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:02.361Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:25:08.030Z","event":"decision","note":"Pour the third tube’s yellow into the first tube, then move its remaining red into the fifth tube.","actions":[{"kind":"click","x":500,"y":349,"key":"","dy":0},{"kind":"click","x":335,"y":349,"key":"","dy":0},{"kind":"click","x":500,"y":349,"key":"","dy":0},{"kind":"click","x":664,"y":349,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:08.031Z","event":"input","action":{"kind":"click","x":500,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:08.288Z","event":"input","action":{"kind":"click","x":335,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:08.539Z","event":"input","action":{"kind":"click","x":500,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:08.794Z","event":"input","action":{"kind":"click","x":664,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:09.059Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:25:12.418Z","event":"decision","note":"Combine both yellow stacks in the empty third tube.","actions":[{"kind":"click","x":335,"y":349,"key":"","dy":0},{"kind":"click","x":500,"y":349,"key":"","dy":0},{"kind":"click","x":418,"y":349,"key":"","dy":0},{"kind":"click","x":500,"y":349,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:12.422Z","event":"input","action":{"kind":"click","x":335,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:12.675Z","event":"input","action":{"kind":"click","x":500,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:12.928Z","event":"input","action":{"kind":"click","x":418,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:13.185Z","event":"input","action":{"kind":"click","x":500,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:13.455Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:25:30.585Z","event":"decision","note":"Pour the last blue and red layers into their matching tubes to finish the board.","actions":[{"kind":"click","x":335,"y":349,"key":"","dy":0},{"kind":"click","x":582,"y":349,"key":"","dy":0},{"kind":"click","x":418,"y":349,"key":"","dy":0},{"kind":"click","x":664,"y":349,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:30.586Z","event":"input","action":{"kind":"click","x":335,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:30.841Z","event":"input","action":{"kind":"click","x":582,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:31.095Z","event":"input","action":{"kind":"click","x":418,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:31.357Z","event":"input","action":{"kind":"click","x":664,"y":349,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:35.253Z","event":"rating","rating":{"engagement":7,"functionality":9,"continue":7,"pros":"The rules were concise, tube colors were easy to distinguish, and each tap-to-pour action and move count worked as expected through the 10-move clear.","cons":"The results screen showed two stars without explaining what would earn the third.","reason":"Grouping colors was satisfying, though the opening board was straightforward. The controls worked reliably, and I’d try another level to see how the difficulty builds."},"actualModel":"gpt-6.2-sol","seconds":42,"metrics":{"valid":10,"invalid":0,"moves":10,"levels":1,"terminal":true}}

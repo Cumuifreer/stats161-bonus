@@ -1,0 +1,30 @@
+{"time":"2026-12-06T03:16:24.741Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"2a3d4344-7b76-4a80-980e-b6f43567ecee","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:16:26.767Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:16:29.201Z","event":"decision","note":"Click Start to reveal the opening board.","actions":[{"kind":"click","x":500,"y":465,"key":"","dy":0}]}
+{"time":"2026-12-06T03:16:29.205Z","event":"input","action":{"kind":"click","x":500,"y":465,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:29.465Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:16:33.059Z","event":"decision","note":"Pour the red from the second and third tubes into the fourth tube to group them and reveal what’s underneath.","actions":[{"kind":"click","x":418,"y":267,"key":"","dy":0},{"kind":"click","x":582,"y":267,"key":"","dy":0},{"kind":"click","x":500,"y":267,"key":"","dy":0},{"kind":"click","x":582,"y":267,"key":"","dy":0}]}
+{"time":"2026-12-06T03:16:33.064Z","event":"input","action":{"kind":"click","x":418,"y":267,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:33.316Z","event":"input","action":{"kind":"click","x":582,"y":267,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:33.566Z","event":"input","action":{"kind":"click","x":500,"y":267,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:33.819Z","event":"input","action":{"kind":"click","x":582,"y":267,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:34.097Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:16:37.709Z","event":"decision","note":"Collect the yellow from the second and third tubes in the empty fifth tube to uncover their next colors.","actions":[{"kind":"click","x":418,"y":326,"key":"","dy":0},{"kind":"click","x":664,"y":326,"key":"","dy":0},{"kind":"click","x":500,"y":326,"key":"","dy":0},{"kind":"click","x":664,"y":326,"key":"","dy":0}]}
+{"time":"2026-12-06T03:16:37.713Z","event":"input","action":{"kind":"click","x":418,"y":326,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:37.968Z","event":"input","action":{"kind":"click","x":664,"y":326,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:38.250Z","event":"input","action":{"kind":"click","x":500,"y":326,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:38.503Z","event":"input","action":{"kind":"click","x":664,"y":326,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:38.783Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:16:42.888Z","event":"decision","note":"Finish the yellow tube and move the lone red into the fourth tube to free the second tube.","actions":[{"kind":"click","x":336,"y":267,"key":"","dy":0},{"kind":"click","x":664,"y":326,"key":"","dy":0},{"kind":"click","x":418,"y":444,"key":"","dy":0},{"kind":"click","x":582,"y":386,"key":"","dy":0}]}
+{"time":"2026-12-06T03:16:42.893Z","event":"input","action":{"kind":"click","x":336,"y":267,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:43.150Z","event":"input","action":{"kind":"click","x":664,"y":326,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:43.405Z","event":"input","action":{"kind":"click","x":418,"y":444,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:43.661Z","event":"input","action":{"kind":"click","x":582,"y":386,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:43.929Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:16:47.469Z","event":"decision","note":"Group the exposed blue layers in the empty second tube to reveal what’s underneath.","actions":[{"kind":"click","x":336,"y":327,"key":"","dy":0},{"kind":"click","x":418,"y":380,"key":"","dy":0},{"kind":"click","x":500,"y":385,"key":"","dy":0},{"kind":"click","x":418,"y":380,"key":"","dy":0}]}
+{"time":"2026-12-06T03:16:47.471Z","event":"input","action":{"kind":"click","x":336,"y":327,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:47.724Z","event":"input","action":{"kind":"click","x":418,"y":380,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:47.978Z","event":"input","action":{"kind":"click","x":500,"y":385,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:48.234Z","event":"input","action":{"kind":"click","x":418,"y":380,"key":"","dy":0}}
+{"time":"2026-12-06T03:16:48.514Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:16:48.540Z","event":"failed","error":"fetch failed"}

@@ -1,0 +1,44 @@
+{"time":"2026-12-06T03:24:44.946Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"c82ec473-2e68-4a6c-bb13-11b0898337c3","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:24:45.560Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:24:48.904Z","event":"decision","note":"Swap the top-row orange gem with the pink gem below it to line up five oranges.","actions":[{"kind":"click","x":539,"y":278,"key":"","dy":0},{"kind":"click","x":539,"y":356,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:48.910Z","event":"input","action":{"kind":"click","x":539,"y":278,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:49.162Z","event":"input","action":{"kind":"click","x":539,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:49.441Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:24:59.742Z","event":"decision","note":"Swap the bottom-row purple gem with the orange gem above it to make a horizontal match of three purples.","actions":[{"kind":"click","x":383,"y":823,"key":"","dy":0},{"kind":"click","x":383,"y":746,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:59.743Z","event":"input","action":{"kind":"click","x":383,"y":823,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:59.998Z","event":"input","action":{"kind":"click","x":383,"y":746,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:00.299Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:25:08.320Z","event":"decision","note":"Swap the green gem with the blue gem below it to match three greens across the fourth row.","actions":[{"kind":"click","x":383,"y":434,"key":"","dy":0},{"kind":"click","x":383,"y":512,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:08.322Z","event":"input","action":{"kind":"click","x":383,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:08.574Z","event":"input","action":{"kind":"click","x":383,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:08.844Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:25:29.409Z","event":"decision","note":"Swap the green and blue gems in the second row to make a vertical match of four blues.","actions":[{"kind":"click","x":383,"y":356,"key":"","dy":0},{"kind":"click","x":461,"y":356,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:29.410Z","event":"input","action":{"kind":"click","x":383,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:29.663Z","event":"input","action":{"kind":"click","x":461,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:29.945Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:25:47.288Z","event":"decision","note":"Swap the leftmost blue and pink gems in the seventh row to match three blues and trigger an orange cascade.","actions":[{"kind":"click","x":227,"y":746,"key":"","dy":0},{"kind":"click","x":305,"y":746,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:47.289Z","event":"input","action":{"kind":"click","x":227,"y":746,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:47.541Z","event":"input","action":{"kind":"click","x":305,"y":746,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:47.811Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:26:00.297Z","event":"decision","note":"Swap the green gem with the orange below it to match three greens along the bottom row.","actions":[{"kind":"click","x":383,"y":746,"key":"","dy":0},{"kind":"click","x":383,"y":823,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:00.302Z","event":"input","action":{"kind":"click","x":383,"y":746,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:00.560Z","event":"input","action":{"kind":"click","x":383,"y":823,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:00.825Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:26:06.648Z","event":"decision","note":"Swap the green and pink gems in the fourth row to make two vertical matches at once.","actions":[{"kind":"click","x":461,"y":512,"key":"","dy":0},{"kind":"click","x":539,"y":512,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:06.652Z","event":"input","action":{"kind":"click","x":461,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:06.905Z","event":"input","action":{"kind":"click","x":539,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:07.177Z","event":"observe","file":"view-008.jpg"}
+{"time":"2026-12-06T03:26:16.487Z","event":"decision","note":"Swap the purple and blue gems in the third row to make two intersecting blue matches.","actions":[{"kind":"click","x":383,"y":434,"key":"","dy":0},{"kind":"click","x":461,"y":434,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:16.488Z","event":"input","action":{"kind":"click","x":383,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:16.742Z","event":"input","action":{"kind":"click","x":461,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:17.007Z","event":"observe","file":"view-009.jpg"}
+{"time":"2026-12-06T03:26:27.621Z","event":"decision","note":"Swap the top-row yellow gem with the orange below it to line up four yellows in the second row.","actions":[{"kind":"click","x":305,"y":278,"key":"","dy":0},{"kind":"click","x":305,"y":356,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:27.622Z","event":"input","action":{"kind":"click","x":305,"y":278,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:27.874Z","event":"input","action":{"kind":"click","x":305,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:28.140Z","event":"observe","file":"view-010.jpg"}
+{"time":"2026-12-06T03:26:40.617Z","event":"decision","note":"Swap the orange and pink gems in the sixth row to make two vertical matches at once.","actions":[{"kind":"click","x":305,"y":668,"key":"","dy":0},{"kind":"click","x":383,"y":668,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:40.618Z","event":"input","action":{"kind":"click","x":305,"y":668,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:40.870Z","event":"input","action":{"kind":"click","x":383,"y":668,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:41.141Z","event":"observe","file":"view-011.jpg"}
+{"time":"2026-12-06T03:26:52.040Z","event":"decision_after_end"}
+{"time":"2026-12-06T03:26:57.707Z","event":"rating","rating":{"engagement":8,"functionality":8,"continue":7,"pros":"Swaps and matches resolved consistently, and the score and move counters were easy to track.","cons":"The bottom row was partly cut off in the viewport, though the gems were still playable.","reason":"Planning intersecting matches and seeing cascades boost the score kept me engaged. I’d finish the round and try to beat my score, though the basic loop felt familiar."},"actualModel":"gpt-6.2-sol","seconds":120,"metrics":{"valid":10,"invalid":0,"score":880,"moves":10,"levels":0,"terminal":false}}

@@ -1,0 +1,13 @@
+(c) 2010-2019, Style. (http://style64.org)
+
+You MAY NOT: sell this font; include/redistribute this font in any font
+collection regardless of pricing; provide the font for direct download from
+any web site. You MAY: link to "http://style64.org/c64-truetype" in order for
+others to download and install the font; embed this font or its .eot and .woff
+variants for display on any web site using @font-face rules; use this font in
+static images and vector art; include this font as part of a software package
+but ONLY if said software package is freely provided to end users. You may
+also contact us to negotiate a (possibly commercial) license for your use
+outside of these guidelines at "http://style64.org/contact-style".
+
+http://style64.org/c64-truetype/license

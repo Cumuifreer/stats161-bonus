@@ -1,0 +1,51 @@
+{"time":"2026-12-06T03:22:34.750Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"bab311fe-e1ba-47f4-b555-952b79ea0cf2","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:22:35.334Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:22:39.314Z","event":"decision","note":"Swap the purple and red gems in the fourth column to make a vertical red match and a horizontal purple match.","actions":[{"kind":"click","x":461,"y":512,"key":"","dy":0},{"kind":"click","x":461,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:22:39.316Z","event":"input","action":{"kind":"click","x":461,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:39.571Z","event":"input","action":{"kind":"click","x":461,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:39.848Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:22:45.856Z","event":"decision","note":"Swap the marked purple gem with the orange gem to its left to line up four oranges vertically.","actions":[{"kind":"click","x":383,"y":434,"key":"","dy":0},{"kind":"click","x":305,"y":434,"key":"","dy":0}]}
+{"time":"2026-12-06T03:22:45.858Z","event":"input","action":{"kind":"click","x":383,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:46.114Z","event":"input","action":{"kind":"click","x":305,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:46.399Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:22:50.672Z","event":"decision","note":"Move the marked purple gem up to make a row of four purples.","actions":[{"kind":"click","x":305,"y":434,"key":"","dy":0},{"kind":"click","x":305,"y":356,"key":"","dy":0}]}
+{"time":"2026-12-06T03:22:50.674Z","event":"input","action":{"kind":"click","x":305,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:50.926Z","event":"input","action":{"kind":"click","x":305,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:51.218Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:22:54.995Z","event":"decision","note":"Scroll slightly to reveal the bottom of the board while the match resolves.","actions":[{"kind":"scroll","x":816,"y":737,"key":"","dy":205}]}
+{"time":"2026-12-06T03:22:55.025Z","event":"input","action":{"kind":"scroll","x":816,"y":737,"key":"","dy":205}}
+{"time":"2026-12-06T03:22:55.338Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:22:59.251Z","event":"decision","note":"Move the orange bomb up to trigger it in a vertical match of three.","actions":[{"kind":"click","x":383,"y":403,"key":"","dy":0},{"kind":"click","x":383,"y":325,"key":"","dy":0}]}
+{"time":"2026-12-06T03:22:59.253Z","event":"input","action":{"kind":"click","x":383,"y":403,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:59.506Z","event":"input","action":{"kind":"click","x":383,"y":325,"key":"","dy":0}}
+{"time":"2026-12-06T03:22:59.800Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:23:07.548Z","event":"decision","note":"Swap the red gem down in column seven to line up four reds in the sixth row.","actions":[{"kind":"click","x":695,"y":481,"key":"","dy":0},{"kind":"click","x":695,"y":559,"key":"","dy":0}]}
+{"time":"2026-12-06T03:23:07.550Z","event":"input","action":{"kind":"click","x":695,"y":481,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:07.803Z","event":"input","action":{"kind":"click","x":695,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:08.103Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:23:15.794Z","event":"decision","note":"Swap the green and purple gems in the second row from the bottom to match three purples.","actions":[{"kind":"click","x":383,"y":637,"key":"","dy":0},{"kind":"click","x":461,"y":637,"key":"","dy":0}]}
+{"time":"2026-12-06T03:23:15.795Z","event":"input","action":{"kind":"click","x":383,"y":637,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:16.050Z","event":"input","action":{"kind":"click","x":461,"y":637,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:16.331Z","event":"observe","file":"view-008.jpg"}
+{"time":"2026-12-06T03:23:29.044Z","event":"decision","note":"Swap the orange gem with the marked red gem to make a vertical match of three oranges.","actions":[{"kind":"click","x":617,"y":559,"key":"","dy":0},{"kind":"click","x":695,"y":559,"key":"","dy":0}]}
+{"time":"2026-12-06T03:23:29.048Z","event":"input","action":{"kind":"click","x":617,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:29.302Z","event":"input","action":{"kind":"click","x":695,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:29.596Z","event":"observe","file":"view-009.jpg"}
+{"time":"2026-12-06T03:23:41.120Z","event":"decision","note":"Move the blue gem one space right to match three blues in the second column.","actions":[{"kind":"click","x":227,"y":559,"key":"","dy":0},{"kind":"click","x":305,"y":559,"key":"","dy":0}]}
+{"time":"2026-12-06T03:23:41.123Z","event":"input","action":{"kind":"click","x":227,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:41.377Z","event":"input","action":{"kind":"click","x":305,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:41.663Z","event":"observe","file":"view-010.jpg"}
+{"time":"2026-12-06T03:23:56.729Z","event":"decision","note":"Move the blue gem up in the sixth column to match three blues.","actions":[{"kind":"click","x":617,"y":403,"key":"","dy":0},{"kind":"click","x":617,"y":325,"key":"","dy":0}]}
+{"time":"2026-12-06T03:23:56.732Z","event":"input","action":{"kind":"click","x":617,"y":403,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:56.985Z","event":"input","action":{"kind":"click","x":617,"y":325,"key":"","dy":0}}
+{"time":"2026-12-06T03:23:57.280Z","event":"observe","file":"view-011.jpg"}
+{"time":"2026-12-06T03:24:14.503Z","event":"decision","note":"Swap the yellow gem with the blue gem below it to line up three blues in the second row from the bottom.","actions":[{"kind":"click","x":617,"y":637,"key":"","dy":0},{"kind":"click","x":617,"y":715,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:14.506Z","event":"input","action":{"kind":"click","x":617,"y":637,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:14.759Z","event":"input","action":{"kind":"click","x":617,"y":715,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:15.046Z","event":"observe","file":"view-012.jpg"}
+{"time":"2026-12-06T03:24:32.567Z","event":"decision","note":"Swap the purple gem with the red gem below it to match three purples in the fifth column.","actions":[{"kind":"click","x":539,"y":481,"key":"","dy":0},{"kind":"click","x":539,"y":559,"key":"","dy":0}]}
+{"time":"2026-12-06T03:24:32.568Z","event":"input","action":{"kind":"click","x":539,"y":481,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:32.820Z","event":"input","action":{"kind":"click","x":539,"y":559,"key":"","dy":0}}
+{"time":"2026-12-06T03:24:33.116Z","event":"observe","file":"view-013.jpg"}
+{"time":"2026-12-06T03:24:39.085Z","event":"decision_after_end"}
+{"time":"2026-12-06T03:24:44.933Z","event":"rating","rating":{"engagement":8,"functionality":8,"continue":7,"pros":"Gems were easy to distinguish, two-click swaps worked, and the score and move counters made progress easy to track.","cons":"The bottom row was partly cut off until I scrolled, and the visible instructions did not explain the marked gems.","reason":"Planning double matches and watching cascades made the round engaging. The controls worked well despite the layout and instruction gaps. I’d keep playing to beat my score, though the basic loop felt familiar."},"actualModel":"gpt-6.2-sol","seconds":120,"metrics":{"valid":11,"invalid":0,"score":2350,"moves":11,"levels":0,"terminal":false}}

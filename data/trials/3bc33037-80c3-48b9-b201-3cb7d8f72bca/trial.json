@@ -1,0 +1,14 @@
+{
+  "id": "3012fd8b-4982-4b3f-8bc0-f88bd3de5bf7",
+  "attempt": "3bc33037-80c3-48b9-b201-3cb7d8f72bca",
+  "state": "complete",
+  "started": "2026-12-06T03:22:32.113Z",
+  "finished": "2026-12-06T03:23:05.167Z",
+  "calls": 7,
+  "game": "water",
+  "version": "original",
+  "trial": 3,
+  "model": "gpt-6.2-sol",
+  "effort": "xhigh",
+  "promptHash": "a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded"
+}

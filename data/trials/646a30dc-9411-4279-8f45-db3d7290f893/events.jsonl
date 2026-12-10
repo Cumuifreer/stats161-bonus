@@ -1,0 +1,23 @@
+{"time":"2026-12-06T03:25:23.744Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"e8cc9b15-cac6-4bf9-b164-aa8757a1f935","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:25:24.320Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:25:26.584Z","event":"decision","note":"Click Start to reveal the opening board.","actions":[{"kind":"click","x":500,"y":480,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:26.593Z","event":"input","action":{"kind":"click","x":500,"y":480,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:26.856Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:25:31.725Z","event":"decision","note":"Circle below the lower crate and push it up one square.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}]}
+{"time":"2026-12-06T03:25:31.728Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:25:31.983Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:25:32.239Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:25:32.495Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:25:32.770Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:25:41.462Z","event":"decision","note":"Take the right-hand passage to approach the upper crate from below.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}]}
+{"time":"2026-12-06T03:25:41.466Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:25:41.718Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:25:41.971Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:25:42.227Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:25:42.494Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:25:50.833Z","event":"decision","note":"Go around the wall to stand above the upper crate.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:25:50.838Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:25:51.092Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:25:51.349Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:25:51.602Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:25:56.638Z","event":"rating","rating":{"engagement":7,"functionality":8,"continue":8,"pros":"Start and arrow-key inputs worked as expected, the move counter updated, and crates, goals, and walls were easy to distinguish.","cons":"The move counter was dim, and some toolbar icons were not self-explanatory.","reason":"Routing around the walls to line up a crate push made the opening board engaging. I reached the 12-move limit with the puzzle unfinished and wanted to see whether my setup would work."},"actualModel":"gpt-6.2-sol","seconds":27.8,"metrics":{"valid":12,"invalid":0,"moves":12,"levels":0,"terminal":false}}

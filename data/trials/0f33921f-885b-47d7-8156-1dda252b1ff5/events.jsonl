@@ -1,0 +1,41 @@
+{"time":"2026-12-06T03:25:35.265Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"f0d42060-a6e2-43ec-a5c1-5dbb03bf7679","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:25:35.877Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:25:41.502Z","event":"decision","note":"Swap the yellow and orange gems in column seven to make two matches at once.","actions":[{"kind":"click","x":694,"y":512,"key":"","dy":0},{"kind":"click","x":694,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:41.504Z","event":"input","action":{"kind":"click","x":694,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:41.757Z","event":"input","action":{"kind":"click","x":694,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:42.042Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:25:49.880Z","event":"decision","note":"Swap the purple and orange gems in column four to match three purples and set up an orange cascade.","actions":[{"kind":"click","x":460,"y":668,"key":"","dy":0},{"kind":"click","x":460,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:25:49.882Z","event":"input","action":{"kind":"click","x":460,"y":668,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:50.135Z","event":"input","action":{"kind":"click","x":460,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:25:50.428Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:26:07.495Z","event":"decision","note":"Move the lower-left red gem up to match three reds across the fifth row.","actions":[{"kind":"click","x":226,"y":668,"key":"","dy":0},{"kind":"click","x":226,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:07.496Z","event":"input","action":{"kind":"click","x":226,"y":668,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:07.749Z","event":"input","action":{"kind":"click","x":226,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:08.027Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:26:17.214Z","event":"decision","note":"Swap the blue and purple gems in row four to make a horizontal purple match and a vertical blue match.","actions":[{"kind":"click","x":461,"y":512,"key":"","dy":0},{"kind":"click","x":539,"y":512,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:17.218Z","event":"input","action":{"kind":"click","x":461,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:17.471Z","event":"input","action":{"kind":"click","x":539,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:17.741Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:26:25.086Z","event":"decision","note":"Move the bottom-row purple gem one space left to make a purple match and set up a blue cascade.","actions":[{"kind":"click","x":617,"y":824,"key":"","dy":0},{"kind":"click","x":539,"y":824,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:25.088Z","event":"input","action":{"kind":"click","x":617,"y":824,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:25.339Z","event":"input","action":{"kind":"click","x":539,"y":824,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:25.611Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:26:31.758Z","event":"transport_retry","number":1,"error":"ChatGPT inference failed: HTTP 503 (subscription_sharing_user_unavailable)."}
+{"time":"2026-12-06T03:26:41.679Z","event":"decision","note":"Move the orange gem in column six up to match three oranges across the second row.","actions":[{"kind":"click","x":617,"y":434,"key":"","dy":0},{"kind":"click","x":617,"y":356,"key":"","dy":0}]}
+{"time":"2026-12-06T03:26:41.681Z","event":"input","action":{"kind":"click","x":617,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:41.934Z","event":"input","action":{"kind":"click","x":617,"y":356,"key":"","dy":0}}
+{"time":"2026-12-06T03:26:42.210Z","event":"observe","file":"view-007.jpg"}
+{"time":"2026-12-06T03:27:06.522Z","event":"decision","note":"Move the upper orange gem in the rightmost column down one row to line up three oranges.","actions":[{"kind":"click","x":773,"y":434,"key":"","dy":0},{"kind":"click","x":773,"y":512,"key":"","dy":0}]}
+{"time":"2026-12-06T03:27:06.524Z","event":"input","action":{"kind":"click","x":773,"y":434,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:06.777Z","event":"input","action":{"kind":"click","x":773,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:07.043Z","event":"observe","file":"view-008.jpg"}
+{"time":"2026-12-06T03:27:15.637Z","event":"decision","note":"Swap the red and blue gems in column seven to make a vertical blue match and a horizontal red match.","actions":[{"kind":"click","x":695,"y":512,"key":"","dy":0},{"kind":"click","x":695,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:27:15.638Z","event":"input","action":{"kind":"click","x":695,"y":512,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:15.892Z","event":"input","action":{"kind":"click","x":695,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:16.158Z","event":"observe","file":"view-009.jpg"}
+{"time":"2026-12-06T03:27:23.397Z","event":"decision","note":"Move the purple gem in column four up to clear three purples and set up a four-green cascade.","actions":[{"kind":"click","x":461,"y":668,"key":"","dy":0},{"kind":"click","x":461,"y":590,"key":"","dy":0}]}
+{"time":"2026-12-06T03:27:23.398Z","event":"input","action":{"kind":"click","x":461,"y":668,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:23.651Z","event":"input","action":{"kind":"click","x":461,"y":590,"key":"","dy":0}}
+{"time":"2026-12-06T03:27:23.927Z","event":"observe","file":"view-010.jpg"}
+{"time":"2026-12-06T03:27:47.348Z","event":"decision_after_end"}
+{"time":"2026-12-06T03:27:52.757Z","event":"rating","rating":{"engagement":8,"functionality":8,"continue":7,"pros":"Two-click swaps worked consistently on confirmed moves, gem colors were easy to distinguish, and the score and moves remaining were easy to track.","cons":"The bottom row was partly cut off at this screen size, and the visible instructions did not explain the bomb icons.","reason":"Planning double matches and watching cascades boost the score made the round engaging. I'd finish the round and try to beat my score, though the basic match-three loop felt familiar."},"actualModel":"gpt-6.2-sol","seconds":120,"metrics":{"valid":9,"invalid":0,"score":1290,"moves":9,"levels":0,"terminal":false}}

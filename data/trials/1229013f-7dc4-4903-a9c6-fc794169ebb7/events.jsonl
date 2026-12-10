@@ -1,0 +1,29 @@
+{"time":"2026-12-06T03:18:28.852Z","event":"start","model":"gpt-6.2-sol","effort":"xhigh","context":"84567095-3f87-4163-a970-5f405a71893b","promptHash":"a0f2ac0c7780bb900b81839ce15c03a5f2762b57675f8ab257718ceabce5dded","protocol":"gamehub-1"}
+{"time":"2026-12-06T03:18:29.935Z","event":"observe","file":"view-001.jpg"}
+{"time":"2026-12-06T03:18:32.164Z","event":"decision","note":"Dismiss the welcome screen to reveal the opening board.","actions":[{"kind":"click","x":500,"y":479,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:32.172Z","event":"input","action":{"kind":"click","x":500,"y":479,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:32.432Z","event":"observe","file":"view-002.jpg"}
+{"time":"2026-12-06T03:18:35.062Z","event":"decision","note":"Open the help panel to read the controls before moving.","actions":[{"kind":"click","x":542,"y":754,"key":"","dy":0}]}
+{"time":"2026-12-06T03:18:35.077Z","event":"input","action":{"kind":"click","x":542,"y":754,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:35.353Z","event":"observe","file":"view-003.jpg"}
+{"time":"2026-12-06T03:18:46.119Z","event":"decision","note":"Close the help panel and head up the right corridor to get above the upper box.","actions":[{"kind":"click","x":93,"y":685,"key":"","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}]}
+{"time":"2026-12-06T03:18:46.121Z","event":"input","action":{"kind":"click","x":93,"y":685,"key":"","dy":0}}
+{"time":"2026-12-06T03:18:46.382Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:18:46.636Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:18:46.893Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:18:47.155Z","event":"observe","file":"view-004.jpg"}
+{"time":"2026-12-06T03:18:52.890Z","event":"decision","note":"Circle above the upper box and push it down into the open row.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}]}
+{"time":"2026-12-06T03:18:52.893Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowUp","dy":0}}
+{"time":"2026-12-06T03:18:53.148Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:18:53.405Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:18:53.667Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:18:53.939Z","event":"observe","file":"view-005.jpg"}
+{"time":"2026-12-06T03:18:57.810Z","event":"decision","note":"Step around the upper box and push it right into the goal column.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0},{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}]}
+{"time":"2026-12-06T03:18:57.817Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:18:58.072Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowDown","dy":0}}
+{"time":"2026-12-06T03:18:58.331Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:18:58.585Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowRight","dy":0}}
+{"time":"2026-12-06T03:18:58.867Z","event":"observe","file":"view-006.jpg"}
+{"time":"2026-12-06T03:19:07.616Z","event":"decision","note":"Step left to line up with the corridor to the lower box.","actions":[{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}]}
+{"time":"2026-12-06T03:19:07.618Z","event":"input","action":{"kind":"key","x":0,"y":0,"key":"ArrowLeft","dy":0}}
+{"time":"2026-12-06T03:19:13.612Z","event":"rating","rating":{"engagement":7,"functionality":9,"continue":8,"pros":"The help panel clearly explained the controls, arrow-key moves and box pushes worked as expected, and boxes and goals were easy to distinguish.","cons":"The move counter was faint against the dark background.","reason":"The opening board made me plan how to get behind the boxes, and the controls let me carry out those moves without a hitch. At the 12-move cutoff, I wanted to finish the puzzle."},"actualModel":"gpt-6.2-sol","seconds":38.2,"metrics":{"valid":12,"invalid":0,"moves":12,"levels":0,"terminal":false}}

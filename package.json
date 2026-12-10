@@ -1,0 +1,22 @@
+{
+  "name": "gamehub-playtesting-laboratory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/main.mjs",
+    "dev": "node server/main.mjs --dev",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "5.3.0",
+    "@fontsource/space-mono": "5.3.0",
+    "express": "5.3.0",
+    "jstat": "1.9.6",
+    "lucide-static": "1.88.0",
+    "playwright-core": "1.65.2"
+  }
+}
