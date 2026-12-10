@@ -27,7 +27,7 @@ await new Promise((resolve, reject) => {
 });
 const directory = path.resolve(dev ? '.local/development/data' : 'data');
 const privateDir = path.resolve(dev ? '.local/development/private' : '.local/formal');
-const study = new Study(directory),
+const study = new Study(directory, { privateDir }),
   boards = new Boards(study, privateDir),
   provider = new Provider();
 const runner = new Runner(study, boards, provider, origin);
@@ -138,7 +138,7 @@ app.post('/api/human/start', (req, res) => {
     url: b.url,
     token: b.token,
     metrics: row.metrics,
-    seconds: row.seconds || 0
+    seconds: b.seconds
   });
 });
 app.post('/api/board/:token', (req, res) => {
@@ -146,7 +146,7 @@ app.post('/api/board/:token', (req, res) => {
     b = host.tickets.get(req.params.token);
   if (!b?.row) return res.sendStatus(410);
   host.progress(b, req.body);
-  res.json({ ended: b.ended, seconds: b.row.seconds, metrics: b.row.metrics, reason: b.row.endReason });
+  res.json({ ended: b.ended, seconds: b.seconds, metrics: b.row.metrics, reason: b.row.endReason });
 });
 app.post('/api/human/pause', (req, res) => {
   const b = boards.tickets.get(req.body.token);
@@ -178,40 +178,31 @@ app.post('/api/human/retry', (req, res) => {
     b.row.metrics?.valid + b.row.metrics?.invalid > 0
   )
     throw Error('Cannot repeat this session.');
-  Object.assign(b.row, { status: 'pending', seconds: null, metrics: null, endReason: null });
+  Object.assign(b.row, { status: 'pending', metrics: null, endReason: null });
   fs.rmSync(b.file, { force: true });
   study.save();
   boards.drop(b);
   res.json({ ok: true });
 });
 app.post('/api/human/edit', (req, res) => {
-  const row = study.row(req.body.id),
-    { rating, why, seconds } = req.body;
-  if (
-    row.group !== 'human' ||
-    typeof why !== 'string' ||
-    !why.trim() ||
-    why.length > 2000 ||
-    (seconds !== null && (!Number.isFinite(seconds) || seconds < 0))
-  )
-    throw Error('Identify a real human record, its source, and a valid duration.');
+  const row = study.row(req.body.id);
+  if (row.group !== 'human') throw Error('Choose a human study record.');
   if (row !== study.next(row.subject) && row.status !== 'complete')
     throw Error('Enter outstanding sessions in their assigned order.');
-  const valid = validateRating(rating);
+  const valid = validateRating(req.body.rating);
   study.data.audit.push({
     id: row.id,
     at: new Date().toISOString(),
-    why,
-    before: { rating: row.rating, seconds: row.seconds, status: row.status }
+    before: { rating: row.rating, status: row.status }
   });
   const b = leases.get(row.subject);
   if (b?.row.id === row.id) {
     boards.drop(b);
     leases.delete(row.subject);
   }
-  row.seconds = seconds;
   row.enteredBy = 'administrator';
   study.complete(row, valid);
+  fs.rmSync(path.join(privateDir, 'checkpoints', row.id + '.json'), { force: true });
   res.json({ ok: true });
 });
 app.get('/board/:token/{*file}', (req, res) => forBoard(req.params.token).serve(req, res));

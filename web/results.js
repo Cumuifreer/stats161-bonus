@@ -27,7 +27,7 @@ export async function results(s) {
     `<div class="metrics">${[
       ['users', 'Human ratings', a.progress.human.complete + ' / 48'],
       ['bot', 'AI ratings', a.progress.ai.complete + ' / 40'],
-      ['activity', 'Human mean time', num(a.exposure.human.seconds) + ' s'],
+      ['activity', 'Human mean attempts', num(a.exposure.human.attempts)],
       ['clock', 'AI mean time', num(a.exposure.ai.seconds) + ' s']
     ]
       .map(
@@ -85,7 +85,7 @@ export async function results(s) {
    )
  )}</div>
  <div class="panel"><details open><summary>Raw session records · ${s.rows.length} assigned</summary>${tab(
-   ['Player / trial', 'Game', 'Version', 'Order', 'Status', 'Seconds', 'Total', 'Feedback'],
+   ['Player / trial', 'Game', 'Version', 'Order', 'Status', 'AI seconds', 'Total', 'Feedback'],
    s.rows.map((r) =>
      tr([
        esc(r.subject),
@@ -93,7 +93,7 @@ export async function results(s) {
        ver(r.version),
        r.position ?? '—',
        r.status,
-       num(r.seconds),
+       r.group === 'ai' ? num(r.seconds) : '—',
        total(r.rating),
        r.rating ? btn('View', 'feedback', '', '', `data-id="${r.id}"`) : '—'
      ])

@@ -20,7 +20,7 @@ function show(s) {
   const draftKey = 'gamehub.rating.' + s.id;
   const draft = JSON.parse(localStorage.getItem(draftKey) || '{}');
   const noAttempts = !playing && !((s.metrics?.valid || 0) + (s.metrics?.invalid || 0));
-  app.innerHTML = `<div class="session"><header class="sessionhead"><div class="flex">${icon('flask-conical')} <b>${s.name}</b> <small>${s.subject} · Session ${s.position} of 8</small></div><div class="actions"><span class="mono" id="timer">${Math.ceil(120 - s.seconds)}s</span>${btn('Save & exit', 'session-pause', 'pause')}</div></header>${playing ? `<div class="boardarea">${stage(s.url)}</div>` : `<div class="panel ratebox"><div class="kicker">Session ${s.position} of 8</div><h2>Rate your experience</h2><p>${s.name}</p>${noAttempts ? '<p>No gameplay attempts were recorded. Repeat the opening board to rate this experience.</p>' + btn('Repeat exposure', 'session-retry') : ratingForm(draft)}</div>`}</div>`;
+  app.innerHTML = `<div class="session"><header class="sessionhead"><div class="flex">${icon('flask-conical')} <b>${s.name}</b> <small>${s.subject} · Session ${s.position} of 8</small></div><div class="actions">${playing ? `<span class="mono" id="timer">${Math.ceil(120 - s.seconds)}s</span>` : ''}${btn('Save & exit', 'session-pause', 'pause')}</div></header>${playing ? `<div class="boardarea">${stage(s.url)}</div>` : `<div class="panel ratebox"><div class="kicker">Session ${s.position} of 8</div><h2>Rate your experience</h2><p>${s.name}</p>${noAttempts ? '<p>No gameplay attempts were recorded. Repeat the opening board to rate this experience.</p>' + btn('Repeat exposure', 'session-retry') : ratingForm(draft)}</div>`}</div>`;
   if (playing) {
     fitStage();
     const frame = app.querySelector('iframe');

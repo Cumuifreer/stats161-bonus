@@ -112,7 +112,7 @@ export class Boards {
       row,
       file,
       saved,
-      seconds: row?.seconds || 0,
+      seconds: row?.group === 'human' ? protocol.seconds - (saved.remaining ?? protocol.seconds) : row?.seconds || 0,
       last: null,
       ended: false
     };
@@ -131,12 +131,8 @@ export class Boards {
     if (b.last && !b.paused)
       b.seconds = Math.min(protocol.seconds, b.seconds + Math.min(3, (now - b.last) / 1000));
     b.last = now;
-    b.row.seconds = Math.round(b.seconds * 10) / 10;
+    if (b.row.group === 'ai') b.row.seconds = Math.round(b.seconds * 10) / 10;
     if (p?.metrics) b.row.metrics = p.metrics;
-    if (p?.checkpoint && b.row.group === 'human') {
-      b.saved = p.checkpoint;
-      atomic(b.file, b.saved);
-    }
     const m = b.row.metrics;
     const reason = m?.terminal
       ? 'Board ended'
@@ -148,7 +144,14 @@ export class Boards {
     if (reason) {
       b.ended = true;
       b.row.endReason = reason;
-      if (b.row.group === 'human') b.row.status = 'rating';
+      if (b.row.group === 'human') {
+        b.row.status = 'rating';
+        fs.rmSync(b.file, { force: true });
+      }
+    } else if (b.row.group === 'human') {
+      // Only unfinished sessions need a countdown checkpoint for resuming play.
+      b.saved = { ...(p?.checkpoint ?? b.saved), remaining: protocol.seconds - b.seconds };
+      atomic(b.file, b.saved);
     }
     this.study.save();
   }

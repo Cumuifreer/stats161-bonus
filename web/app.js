@@ -121,31 +121,25 @@ function profile(p) {
     next = rs.find((r) => r.status !== 'complete');
   modal(
     'Participant ' + p,
-    `<p>${rs.filter((r) => r.status === 'complete').length} of 8 sessions completed. Each session begins on the opening board and ends after 12 attempts, two minutes, or the board ending. Use the mouse or keyboard to play manually.</p>${next ? `<p class="field">Next · ${state.games[next.game].name} · Session ${next.position}</p>${btn(next.status === 'rating' ? 'Resume rating' : 'Enter participant session', 'enter', 'play', 'primary', `data-subject="${p}"`)}` : ''}<div class="panel"><details><summary>Administrator · verified records</summary><p>Enter or correct feedback from a real play session.</p><div class="tblwrap"><table><tbody>${rs.map((r) => `<tr><td>${r.position}</td><td>${state.games[r.game].name}</td><td>${r.status}</td><td>${r.status === 'complete' || r === next ? btn('Edit', 'edit', 'pencil', '', `data-id="${r.id}"`) : ''}</td></tr>`).join('')}</tbody></table></div></details></div>`
+    `<p>${rs.filter((r) => r.status === 'complete').length} of 8 sessions completed. Each session begins on the opening board and ends after 12 attempts, two minutes, or the board ending. Use the mouse or keyboard to play manually.</p>${next ? `<p class="field">Next · ${state.games[next.game].name} · Session ${next.position}</p>${btn(next.status === 'rating' ? 'Resume rating' : 'Enter participant session', 'enter', 'play', 'primary', `data-subject="${p}"`)}` : ''}<div class="panel"><details><summary>Human study records</summary><p>Choose a session to enter or edit its feedback.</p><div class="tblwrap"><table><tbody>${rs.map((r) => `<tr><td>${r.position}</td><td>${state.games[r.game].name}</td><td>${r.status}</td><td>${r.status === 'complete' || r === next ? btn('Edit', 'edit', 'pencil', '', `data-id="${r.id}"`) : ''}</td></tr>`).join('')}</tbody></table></div></details></div>`
   );
 }
 function edit(id) {
   const r = row(id);
   editing = id;
   modal(
-    'Verified record · ' + r.subject,
+    'Human study record · ' + r.subject,
     `<p>${state.games[r.game].name} · ${ver(r.version)} · Session ${r.position}</p>${ratingForm(r.rating || {}, true)}`
   );
   const form = dialog.querySelector('form');
-  form.elements.seconds.value = r.seconds ?? '';
   form.onsubmit = async (e) => {
     e.preventDefault();
     const data = readRating(form);
     try {
-      await api('human/edit', {
-        id: editing,
-        rating: data,
-        seconds: data.seconds === '' ? null : Number(data.seconds),
-        why: data.why
-      });
+      await api('human/edit', { id: editing, rating: data });
       dialog.close();
       await render();
-      toast('Verified record saved.');
+      toast('Human study record saved.');
     } catch (err) {
       toast(err.message);
     }

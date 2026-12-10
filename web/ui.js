@@ -51,7 +51,7 @@ export function fitStage() {
 window.addEventListener('resize', fitStage);
 export const stage = (url) =>
   `<div class="stage"><iframe title="Game board" src="${esc(url)}"></iframe></div>`;
-export function ratingForm(r = {}, admin = false) {
+export function ratingForm(r = {}, editing = false) {
   const labels = {
     engagement: 'Engagement',
     functionality: 'Functionality',
@@ -75,7 +75,7 @@ export function ratingForm(r = {}, admin = false) {
     )
     .join(
       ''
-    )}${admin ? '<label class="field">Recorded play time in seconds (leave blank if unknown)<input name="seconds" type="number" min="0" step="any"></label><label class="field">Source or reason for correction<input name="why" required maxlength="2000"></label>' : ''}<button class="btn primary" type="submit">${admin ? 'Save verified record' : 'Submit rating & continue'} ${icon('arrow-right')}</button></form>`;
+    )}<button class="btn primary" type="submit">${editing ? 'Save human study record' : 'Submit rating & continue'} ${icon('arrow-right')}</button></form>`;
 }
 document.addEventListener('input', (e) => {
   if (e.target.form?.id === 'rating-form') {

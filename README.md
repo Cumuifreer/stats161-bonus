@@ -1,6 +1,6 @@
 # GameHub
 
-GameHub is my UCLA STAT 161 bonus project. It compares how people and an AI playtester rate two versions of each of four puzzle games. As of December 10, 2026, all 40 AI trials are complete. P01–P06 have assigned play orders, and none of the six participants has started yet.
+GameHub is my UCLA STAT 161 bonus project. It compares how people and an AI playtester rate two versions of each of four puzzle games. The local study has 40 AI ratings and 48 human ratings from P01–P06.
 
 ## Run on a Mac
 

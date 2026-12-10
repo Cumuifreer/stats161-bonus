@@ -68,7 +68,7 @@ function newStudy() {
     rows.push({
       id: randomUUID(),
       status: 'pending',
-      seconds: null,
+      ...(fields.group === 'ai' ? { seconds: null } : {}),
       rating: null,
       metrics: null,
       ...fields
@@ -103,7 +103,7 @@ export function atomic(file, value) {
   fs.renameSync(file + '.tmp', file);
 }
 export class Study {
-  constructor(directory, { practice = false } = {}) {
+  constructor(directory, { practice = false, privateDir } = {}) {
     this.directory = directory;
     this.file = path.join(directory, 'study.json');
     this.data = fs.existsSync(this.file)
@@ -111,11 +111,29 @@ export class Study {
       : practice
         ? { rows: [], settings: { model: 'gpt-6.2-sol', effort: 'xhigh' } }
         : newStudy();
-    for (const r of this.data.rows)
+    for (const edit of this.data.audit || []) {
+      delete edit.why;
+      if (edit.before) delete edit.before.seconds;
+    }
+    for (const r of this.data.rows) {
+      if (r.group === 'human' && 'seconds' in r) {
+        if (privateDir) {
+          const file = path.join(privateDir, 'checkpoints', r.id + '.json');
+          if (r.status === 'playing' && Number.isFinite(r.seconds)) {
+            const saved = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file)) : {};
+            saved.remaining ??= Math.max(0, protocol.seconds - r.seconds);
+            atomic(file, saved);
+          } else if (r.status !== 'playing') {
+            fs.rmSync(file, { force: true });
+          }
+        }
+        delete r.seconds;
+      }
       if (r.group === 'ai' && r.status === 'playing') {
         r.status = 'pending';
         r.interruption = 'Service stopped before rating.';
       }
+    }
     this.save();
   }
   save() {
